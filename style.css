@@ -1,1 +1,270 @@
+:root {
+    --azul: #1d3957;
+    --azul-oscuro: #122a42;
+    --verde: #197447;
+    --verde-claro: #e8f5ee;
+    --fondo: #f4f7fa;
+    --blanco: #ffffff;
+    --texto: #243447;
+    --gris: #536273;
+    --borde: #dce4eb;
+}
 
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+header {
+    background: var(--azul);
+    color: var(--blanco);
+}
+
+.navegacion {
+    max-width: 1150px;
+    margin: auto;
+    padding: 20px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.marca {
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--blanco);
+    text-decoration: none;
+}
+
+.enlaces {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.enlaces a {
+    color: var(--blanco);
+    text-decoration: none;
+}
+
+.enlaces a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        var(--azul-oscuro),
+        var(--azul)
+    );
+
+    color: var(--blanco);
+    padding: 100px 25px;
+}
+
+.hero-contenido {
+    max-width: 1050px;
+    margin: auto;
+}
+
+.version {
+    display: inline-block;
+    background: var(--verde);
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 60px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+    max-width: 750px;
+}
+
+.hero p {
+    font-size: 20px;
+    max-width: 650px;
+    margin-bottom: 28px;
+}
+
+.boton,
+.boton-secundario {
+    display: inline-block;
+    padding: 12px 23px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 5px 8px 5px 0;
+}
+
+.boton {
+    background: var(--verde);
+    color: var(--blanco);
+}
+
+.boton:hover {
+    background: #105c36;
+}
+
+.boton-secundario {
+    color: var(--blanco);
+    border: 1px solid #ffffff;
+}
+
+.boton-secundario:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.seccion {
+    max-width: 1100px;
+    margin: 55px auto;
+    padding: 0 24px;
+}
+
+.seccion h2 {
+    color: var(--azul);
+    font-size: 30px;
+    margin-bottom: 24px;
+    line-height: 1.3;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(250px, 1fr)
+    );
+    gap: 20px;
+}
+
+.tarjeta {
+    background: var(--blanco);
+    border: 1px solid var(--borde);
+    border-top: 4px solid var(--verde);
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(29, 57, 87, 0.04);
+}
+
+.tarjeta h3 {
+    color: var(--azul);
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.tarjeta p {
+    color: var(--gris);
+}
+
+.bloque {
+    background: var(--verde-claro);
+    border-radius: 10px;
+    padding: 35px;
+    border-left: 5px solid var(--verde);
+}
+
+.bloque p {
+    margin-bottom: 15px;
+}
+
+.documento {
+    background: var(--blanco);
+    max-width: 900px;
+    margin: 45px auto;
+    padding: 45px;
+    border-radius: 10px;
+    border: 1px solid var(--borde);
+}
+
+.documento h1 {
+    color: var(--azul);
+    font-size: 36px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.documento h2 {
+    color: var(--azul);
+    margin: 30px 0 12px;
+    font-size: 22px;
+}
+
+.documento p {
+    margin-bottom: 15px;
+}
+
+.documento a {
+    color: var(--verde);
+    overflow-wrap: anywhere;
+}
+
+ul {
+    padding-left: 25px;
+    margin: 15px 0;
+}
+
+li {
+    margin-bottom: 7px;
+}
+
+footer {
+    background: var(--azul-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer a {
+    color: var(--blanco);
+}
+
+.nota {
+    font-size: 13px;
+    color: #d4e2ee;
+    margin-top: 12px;
+}
+
+a:focus-visible {
+    outline: 3px solid #dd9d35;
+    outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+
+    .hero {
+        padding: 65px 20px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .documento {
+        margin: 20px 12px;
+        padding: 25px;
+    }
+
+    .documento h1 {
+        font-size: 29px;
+    }
+
+    .seccion h2 {
+        font-size: 25px;
+    }
+
+}
